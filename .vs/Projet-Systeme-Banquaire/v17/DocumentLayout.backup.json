@@ -1,0 +1,280 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\projet-systeme-banquaire\\gestionnaireclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\gestionnaireclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\projet-systeme-banquaire\\ajouterclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\ajouterclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\projet-systeme-banquaire\\ajouterclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\ajouterclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\projet-systeme-banquaire\\modifierclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\modifierclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\projet-systeme-banquaire\\modifierclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\modifierclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\projet-systeme-banquaire\\gestionnaireclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\gestionnaireclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\projet-systeme-banquaire\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\projet-systeme-banquaire\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\projet-systeme-banquaire\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\projet-systeme-banquaire\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37C1AA8E-AC9F-4055-9D6F-5658D45DCCD5}|Test-Unitaire\\Test-Unitaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\test-unitaire\\convertisseurtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37C1AA8E-AC9F-4055-9D6F-5658D45DCCD5}|Test-Unitaire\\Test-Unitaire.csproj|solutionrelative:test-unitaire\\convertisseurtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\projet-systeme-banquaire\\convertisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\convertisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\projet-systeme-banquaire\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37C1AA8E-AC9F-4055-9D6F-5658D45DCCD5}|Test-Unitaire\\Test-Unitaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\test-unitaire\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37C1AA8E-AC9F-4055-9D6F-5658D45DCCD5}|Test-Unitaire\\Test-Unitaire.csproj|solutionrelative:test-unitaire\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37C1AA8E-AC9F-4055-9D6F-5658D45DCCD5}|Test-Unitaire\\Test-Unitaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\test-unitaire\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37C1AA8E-AC9F-4055-9D6F-5658D45DCCD5}|Test-Unitaire\\Test-Unitaire.csproj|solutionrelative:test-unitaire\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|c:\\users\\mehdy\\desktop\\projet-systeme-banquaire\\projet-systeme-banquaire\\convertisseur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1717F03-13AF-44BC-834E-2E5FEB0F9751}|Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire.csproj|solutionrelative:projet-systeme-banquaire\\convertisseur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AjouterClient.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\AjouterClient.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\AjouterClient.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\AjouterClient.cs [Conception]",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\AjouterClient.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T19:21:13.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AjouterClient.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\AjouterClient.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\AjouterClient.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\AjouterClient.cs",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\AjouterClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T13:29:40.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GestionnaireClient.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\GestionnaireClient.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\GestionnaireClient.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\GestionnaireClient.cs [Conception]",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\GestionnaireClient.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T20:19:11.974Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ModifierClient.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\ModifierClient.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\ModifierClient.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\ModifierClient.cs",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\ModifierClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T08:02:37.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ModifierClient.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\ModifierClient.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\ModifierClient.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\ModifierClient.cs [Design]",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\ModifierClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T08:06:41.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GestionnaireClient.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\GestionnaireClient.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\GestionnaireClient.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\GestionnaireClient.cs",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\GestionnaireClient.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwBwAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-17T22:55:55.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Form1.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\Form1.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Form1.cs [Conception]",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\Form1.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T18:46:14.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Class1.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\Class1.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Class1.cs",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T14:09:07.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form3.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Form3.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\Form3.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Form3.cs [Conception]",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\Form3.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-06T15:17:43.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Form3.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\Form3.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Form3.cs",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T10:32:05.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConvertisseurTests.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Test-Unitaire\\ConvertisseurTests.cs",
+              "RelativeDocumentMoniker": "Test-Unitaire\\ConvertisseurTests.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Test-Unitaire\\ConvertisseurTests.cs",
+              "RelativeToolTip": "Test-Unitaire\\ConvertisseurTests.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T13:41:04.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Convertisseur.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Convertisseur.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\Convertisseur.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Convertisseur.cs [Conception]",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\Convertisseur.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-02T07:51:37.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Form2.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\Form2.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Form2.cs",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\Form2.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAzwA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T12:33:15.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Test-Unitaire\\Test1.cs",
+              "RelativeDocumentMoniker": "Test-Unitaire\\Test1.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Test-Unitaire\\Test1.cs",
+              "RelativeToolTip": "Test-Unitaire\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T08:54:47.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Test-Unitaire\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "Test-Unitaire\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Test-Unitaire\\MSTestSettings.cs",
+              "RelativeToolTip": "Test-Unitaire\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T08:54:16.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Convertisseur.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Convertisseur.Designer.cs",
+              "RelativeDocumentMoniker": "Projet-Systeme-Banquaire\\Convertisseur.Designer.cs",
+              "ToolTip": "C:\\Users\\mehdy\\Desktop\\Projet-Systeme-Banquaire\\Projet-Systeme-Banquaire\\Convertisseur.Designer.cs",
+              "RelativeToolTip": "Projet-Systeme-Banquaire\\Convertisseur.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T09:43:39.339Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
